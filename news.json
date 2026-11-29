@@ -3,6 +3,17 @@
   "topic": "humanoid robot market: funding, manufacturers, deployments, IPOs, adoption",
   "items": [
     {
+      "iso": "2026-11-29",
+      "chip": "Product",
+      "title": "Samsung's humanoid passes its board review",
+      "summary": "Samsung ran a roughly 90-minute demo of its in-house humanoid for board members at its Seoul R&D Campus on 26 November, focused on whole-body control and in-hand manipulation, according to The Chosun Daily. Samsung plans to train it on factory task data and verify the skills on a test production line ahead of its expected CES 2027 debut.",
+      "source": "humanoid.guide",
+      "date": "29 Nov 2026",
+      "url": "https://humanoid.guide/samsung-humanoid-advances-to-board-demo-of-balance-and-handling/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2026/11/image-42.jpg",
+      "credit": "Image © Humanoid Guide"
+    },
+    {
       "iso": "2026-11-28",
       "chip": "Deployment",
       "title": "ROKAE's wheeled humanoid handles hazardous samples in a CNPC lab",
