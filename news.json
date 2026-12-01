@@ -38,7 +38,7 @@
     {
       "iso": "2026-11-29",
       "chip": "Product",
-      "title": "Samsung's humanoid passes its board review",
+      "title": "Samsung demos its humanoid to the board",
       "summary": "Samsung ran a roughly 90-minute demo of its in-house humanoid for board members at its Seoul R&D Campus on 26 November, focused on whole-body control and in-hand manipulation, according to The Chosun Daily. Samsung plans to train it on factory task data and verify the skills on a test production line ahead of its expected CES 2027 debut.",
       "source": "humanoid.guide",
       "date": "29 Nov 2026",
@@ -50,7 +50,7 @@
       "iso": "2026-11-28",
       "chip": "Deployment",
       "title": "ROKAE's wheeled humanoid handles hazardous samples in a CNPC lab",
-      "summary": "ROKAE Robotics and AI firm TermiTech have tested a 23-DoF wheeled humanoid on a hazardous chemical-sample workflow at CNPC's Beijing Digital Intelligence Research Institute, covering sample identification, container handling, liquid dispensing and delivery between stations. The system ran the tasks autonomously, according to the partners, though no success rates or trial durations were disclosed.",
+      "summary": "ROKAE Robotics and AI firm TermiTech have tested a 23-DoF wheeled humanoid on a hazardous chemical-sample workflow at CNPC's Beijing Digital Intelligence Research Institute, covering sample identification, container handling, liquid dispensing and delivery between stations. The system ran the tasks autonomously, according to Gasgoo as cited by humanoid.guide, though no success rates or trial durations were disclosed.",
       "source": "humanoid.guide",
       "date": "28 Nov 2026",
       "url": "https://humanoid.guide/rokae-wheeled-humanoid-completes-cnpc-lab-tests-with-termitech/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
