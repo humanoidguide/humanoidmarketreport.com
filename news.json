@@ -4,6 +4,17 @@
   "items": [
     {
       "iso": "2026-11-30",
+      "chip": "Expansion",
+      "title": "Faraday Future's robot unit opens a Middle East storefront",
+      "summary": "FF EAI Robotics (Nasdaq: FFR) used a Dubai event to bring six more robots to the region, giving it a nine-product lineup of humanoids, quadrupeds and mobile manipulators priced from AED 1,190 to AED 650,000, according to the company. Local partner Origin Group will handle sales, rental and robot-as-a-service, though no orders were announced and commercial terms are still to be agreed.",
+      "source": "FF EAI Robotics (PR Newswire)",
+      "date": "30 Nov 2026",
+      "url": "https://www.prnewswire.com/news-releases/ff-eai-robotics-ecosystem-ffr-debuts-six-robots-and-five-application-scenarios-at-dubai-event-opening-a-new-phase-for-physical-ai-commercialization-in-the-middle-east-302953236.html",
+      "image": "https://mmx.prnewswire.com/media/MS2045220/20261130194214EST_image_1.jpg?id=OA3107115&p=medium",
+      "credit": "Image © Faraday Future"
+    },
+    {
+      "iso": "2026-11-30",
       "chip": "Product",
       "title": "LG puts CLOiD on two legs for CES 2027",
       "summary": "LG Electronics will show its CLOiD humanoid in bipedal form for the first time at its LG World Premiere in Las Vegas on 5 January 2027, according to the company – a step up from the wheeled CLOiD it showed at CES 2026. LG has not released specs, pricing or a commercial timeline.",
