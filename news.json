@@ -3,6 +3,17 @@
   "topic": "humanoid robot market: funding, manufacturers, deployments, IPOs, adoption",
   "items": [
     {
+      "iso": "2026-11-30",
+      "chip": "Product",
+      "title": "LG puts CLOiD on two legs for CES 2027",
+      "summary": "LG Electronics will show its CLOiD humanoid in bipedal form for the first time at its LG World Premiere in Las Vegas on 5 January 2027, according to the company – a step up from the wheeled CLOiD it showed at CES 2026. LG has not released specs, pricing or a commercial timeline.",
+      "source": "LG Electronics",
+      "date": "30 Nov 2026",
+      "url": "https://www.prnewswire.com/news-releases/lg-electronics-to-showcase-lifes-good-where-physical-ai-moves-life-forward-at-ces-2027-302953276.html",
+      "image": "https://mmx.prnewswire.com/media/MS2045214/20261130193136EST_image_1.jpg?id=OA3107102&p=medium",
+      "credit": "Image © LG Electronics"
+    },
+    {
       "iso": "2026-11-29",
       "chip": "Product",
       "title": "Ubtech readies Walker S3 for factories and warehouses",
