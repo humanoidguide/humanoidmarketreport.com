@@ -81,6 +81,17 @@
     },
     {
       "iso": "2026-11-26",
+      "chip": "Deployment",
+      "title": "Siemens puts an AGIBOT humanoid on its Amberg relay line",
+      "summary": "PIA Automation is piloting AGIBOT's I-Bot 2.0 at Siemens' Amberg plant, where the humanoid carries bins of contacts and housings to a feeder on a relay line in a planned six-minute cycle, according to PIA. The robot is still programmed task by task, and PIA is aiming for full operational readiness in the first half of 2027.",
+      "source": "PIA Automation",
+      "date": "26 Nov 2026",
+      "url": "https://www.piagroup.com/en/news/2026-11-26-humanoid-robots-make-their-way-onto-the-factory-floor/",
+      "image": "https://www.piagroup.com/fileadmin/_processed_/9/e/csm_PIA_Automation_I-Bot_2.0_Industrial_Application_b4b077aded.webp",
+      "credit": "Image © PIA Automation"
+    },
+    {
+      "iso": "2026-11-26",
       "chip": "Launch",
       "title": "Noetix takes Boomy to Kickstarter from $3,599",
       "summary": "Noetix Robotics has opened Kickstarter pledges for Boomy, a 97 cm, 21-DoF programmable biped for beginners and coding work, starting at $3,599 for super early backers and $5,999 for an Edu version that adds an NVIDIA Jetson Orin NX and a RealSense depth camera. Delivery timing depends on campaign fulfillment, according to humanoid.guide.",
