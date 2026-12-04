@@ -3,6 +3,28 @@
   "topic": "humanoid robot market: funding, manufacturers, deployments, IPOs, adoption",
   "items": [
     {
+      "iso": "2026-12-03",
+      "chip": "Deployment",
+      "title": "Agility's Digit heads to Air Force aircraft inspections",
+      "summary": "Asylon Robotics has won a multi-million-dollar SBIR Direct-to-Phase II contract to put Agility's Digit humanoid to work alongside its drones and robot dogs at the Warner Robins Air Logistics Complex in Georgia, according to the company. Over 18 months, Asylon aims to cut aircraft inspection times from days or weeks to hours, with one operator overseeing the mixed fleet through an agentic AI manager.",
+      "source": "Asylon Robotics (PR Newswire)",
+      "date": "3 Dec 2026",
+      "url": "https://www.prnewswire.com/news-releases/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections-302957365.html",
+      "image": "https://mmx.prnewswire.com/media/MS2047603/image-2.jpg?id=OA3114090&p=medium",
+      "credit": "Image © Asylon Robotics"
+    },
+    {
+      "iso": "2026-12-03",
+      "chip": "Regulation",
+      "title": "China drafts ethics and privacy rules for humanoids",
+      "summary": "China's MIIT has proposed nine mandatory national standards for humanoid robots, covering ethics such as limits on fostering emotional dependence and disclosure that users are dealing with a machine, plus privacy, electrical safety, chargers and data recording. Public comments run 3–9 December; the standards are still drafts with an 18-month development cycle.",
+      "source": "humanoid.guide",
+      "date": "3 Dec 2026",
+      "url": "https://humanoid.guide/china-proposes-humanoid-robot-ethics-rules-for-care-settings/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2026/12/image-3.jpg",
+      "credit": "Image © Humanoid Guide"
+    },
+    {
       "iso": "2026-11-30",
       "chip": "Expansion",
       "title": "Faraday Future's robot unit opens a Middle East storefront",
