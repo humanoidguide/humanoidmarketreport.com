@@ -4,6 +4,17 @@
   "items": [
     {
       "iso": "2026-12-03",
+      "chip": "Partnership",
+      "title": "Galbot signs on as table tennis's first robot partner",
+      "summary": "Galbot has become an Official Partner of the ITTF World Cup, the first embodied-AI company to hold an exclusive deal with the federation, according to Galbot; the two plan joint work on venue services, youth training and human-versus-robot play, debuting at the 2027 Singles World Cup in Montpellier. No fee or contract length was disclosed, and Galbot says its humanoid-run kiosks already operate at nearly 200 sites across almost 50 Chinese cities.",
+      "source": "Galbot (PR Newswire)",
+      "date": "3 Dec 2026",
+      "url": "https://www.prnewswire.com/news-releases/galbot-and-ittf-announce-strategic-partnership-in-embodied-ai-as-federation-marks-its-centenary-302956662.html",
+      "image": "https://mmx.prnewswire.com/media/MS2047142/20261203035502EST_image_1.jpg?id=OA3112774&p=medium",
+      "credit": "Image © Galbot"
+    },
+    {
+      "iso": "2026-12-03",
       "chip": "Shipments",
       "title": "Humanoid shipments top 16,000 in Q3",
       "summary": "Makers shipped more than 16,000 humanoids worldwide in the third quarter, taking the 2026 total past 38,000, according to Counterpoint Research. AGIBOT led with a 28.8% share ahead of Unitree (26.1%) and UBTECH (19.8%). Counterpoint says greeting and guide robots in public spaces drove most of the growth, while factory and warehouse work is still mostly proof-of-concept.",
