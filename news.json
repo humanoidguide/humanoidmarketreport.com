@@ -4,6 +4,17 @@
   "items": [
     {
       "iso": "2026-12-06",
+      "chip": "Defense",
+      "title": "Norinco shows a humanoid built for combat engineering",
+      "summary": "Chinese state arms maker Norinco has shown a humanoid crawling under barbed wire and placing a mock charge – one of three prototypes aimed at engineering, chemical-defence and reconnaissance work – in CCTV footage released ahead of the Zhuhai airshow. Norinco says its sensors let the robot navigate and patrol on its own, but the footage does not show whether the filmed run was autonomous.",
+      "source": "humanoid.guide",
+      "date": "6 Dec 2026",
+      "url": "https://humanoid.guide/norinco-demonstrates-humanoid-robot-for-military-missions/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2026/12/image-6.jpg",
+      "credit": "Image © Humanoid Guide"
+    },
+    {
+      "iso": "2026-12-06",
       "chip": "Pricing",
       "title": "XPeng prices IRON above 300,000 yuan",
       "summary": "XPeng's He Xiaopeng says the IRON humanoid will sell for more than 300,000 yuan (about $45,000) and could earn a margin near 50%, according to Electrek's account of his remarks. He also expects 98% of the robots to go to outside customers – but the margin is a target, not a result, and it is unclear whether it means gross or net.",
@@ -12,6 +23,17 @@
       "url": "https://humanoid.guide/xpeng-puts-iron-price-above-300000-yuan-eyes-50-margin/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
       "image": "https://humanoid.guide/wp-content/uploads/2026/12/image-5.jpg",
       "credit": "Image © Humanoid Guide"
+    },
+    {
+      "iso": "2026-12-03",
+      "chip": "Turmoil",
+      "title": "Foundation's CEO fires a co-founder – and gets sued",
+      "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc on 25 November after LeBlanc pressed him to repay a $4.6 million company loan Pathak used to buy a home, CNBC reports; LeBlanc has filed a wrongful-termination suit accusing Pathak of misleading investors about the loan, while Pathak has told staff it has nothing to do with the company's cash problems. The humanoid maker missed another payroll for most workers this week as it hunts for emergency financing.",
+      "source": "CNBC",
+      "date": "3 Dec 2026",
+      "url": "https://cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "art": "dark",
+      "artTitle": "Boardroom fallout"
     },
     {
       "iso": "2026-12-03",
