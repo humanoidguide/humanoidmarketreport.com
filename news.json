@@ -4,6 +4,17 @@
   "items": [
     {
       "iso": "2026-12-07",
+      "chip": "Valuation",
+      "title": "Musk: Optimus will be 80% of Tesla",
+      "summary": "Musk told shareholders last week that Optimus will probably make up about 80% of Tesla's revenue in the long run, with Cybercab at roughly 15%, according to CNBC. With SpaceX merger talks now off, CNBC notes that Tesla's growth story leans heavily on Optimus and autonomy – and Optimus has not yet been deployed outside Tesla's own labs and factories.",
+      "source": "CNBC",
+      "date": "7 Dec 2026",
+      "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+      "art": "dark",
+      "artTitle": "Optimus = 80%?"
+    },
+    {
+      "iso": "2026-12-07",
       "chip": "Product",
       "title": "Chengdu unveils Honghu 2, a 2.05-metre heavy-duty biped",
       "summary": "The Chengdu Humanoid Robot Innovation Center has unveiled Honghu 2, a 100 kg biped with 74 degrees of freedom and a listed 50 kg payload, which the developer bills as the world's tallest full-size bipedal humanoid. It is still a prototype with an indicative price of about US$150,000, aimed at construction, heavy industry and logistics, but no delivery date has been given.",
