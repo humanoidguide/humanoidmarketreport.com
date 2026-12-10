@@ -3,6 +3,17 @@
   "topic": "humanoid robot market: funding, manufacturers, deployments, IPOs, adoption",
   "items": [
     {
+      "iso": "2026-12-09",
+      "chip": "Product",
+      "title": "Noble Machines opens preorders for its next-gen Moby",
+      "summary": "California's Noble Machines has launched the next generation of Moby, a bipedal general-purpose robot for manufacturing, logistics and construction that customers can retask by demonstration rather than programming, according to the company. Early-access preorders are open, first customer shipments are planned for Q2 2027, and an undisclosed new round brought in Panasonic, RICOH and Shimizu as strategic investors.",
+      "source": "Robotics 24/7",
+      "date": "9 Dec 2026",
+      "url": "https://www.robotics247.com/article/noble-machines-launches-the-next-generation-of-its-moby-general-purpose-robot",
+      "image": "https://moby.noblemachines.ai/brand/og-image-v15.png",
+      "credit": "Image © Noble Machines"
+    },
+    {
       "iso": "2026-12-07",
       "chip": "Valuation",
       "title": "Musk: Optimus will be 80% of Tesla",
