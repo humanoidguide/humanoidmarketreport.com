@@ -3,6 +3,17 @@
   "topic": "humanoid robot market: funding, manufacturers, deployments, IPOs, adoption",
   "items": [
     {
+      "iso": "2026-12-10",
+      "chip": "Launch",
+      "title": "Pudu takes its D9 biped abroad for the first time",
+      "summary": "Pudu Robotics showed its upgraded D9 full-size humanoid to an international crowd at GITEX Global in Dubai, running on the company's in-house PuduFM foundation model and PuduAgent platform. Pricing, orders and availability for the D9 were not disclosed; Pudu says it has shipped more than 150,000 robots across all categories.",
+      "source": "Pudu Robotics",
+      "date": "10 Dec 2026",
+      "url": "https://www.prnewswire.com/ae/news-releases/pudu-robotics-debuts-upgraded-pudu-d9-humanoid-showcases-multi-robot-smart-mall-at-gitex-global-2026-302963121.html",
+      "image": "https://mmx.prnewswire.com/media/MS2051645/20261210031450EST_image_1.jpg?id=OA3125085&p=medium",
+      "credit": "Image © Pudu Robotics"
+    },
+    {
       "iso": "2026-12-09",
       "chip": "Product",
       "title": "Noble Machines opens preorders for its next-gen Moby",
