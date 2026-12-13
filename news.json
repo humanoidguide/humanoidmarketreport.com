@@ -3,6 +3,17 @@
   "topic": "humanoid robot market: funding, manufacturers, deployments, IPOs, adoption",
   "items": [
     {
+      "iso": "2026-12-12",
+      "chip": "Product",
+      "title": "Amazon's Fauna has built hundreds of Sprouts",
+      "summary": "Fauna Robotics, which Amazon bought in March, has built hundreds of its 3.5-foot padded Sprout humanoids so far and sells them only to developers and labs, with Nvidia, Disney, Stanford, MIT and Carnegie Mellon among its first customers, according to CNBC. Sprout listed at $50,000 before the deal, and CEO Rob Cochran's stated goal is a robot in every home – but no consumer price or release date has been set.",
+      "source": "CNBC",
+      "date": "12 Dec 2026",
+      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+      "art": "green",
+      "artTitle": "Sprout, by Amazon"
+    },
+    {
       "iso": "2026-12-10",
       "chip": "Launch",
       "title": "Pudu takes its D9 biped abroad for the first time",
