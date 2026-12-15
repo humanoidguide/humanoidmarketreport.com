@@ -26,6 +26,17 @@
     },
     {
       "iso": "2026-12-09",
+      "chip": "Deployment",
+      "title": "Geekplus starts batch-shipping its Gino 1 humanoid",
+      "summary": "Hong Kong-listed warehouse-robot maker Geekplus says its wheeled Gino 1 humanoid has moved into batch shipments less than five months after its WAIC debut, with units heading to live warehouses at several unnamed customers for full-scenario validation. It is a testing step, not a volume rollout: Geekplus hasn't disclosed unit counts, customers or pricing, and says the field data will feed back into its embodied AI models.",
+      "source": "Geekplus (EQS News)",
+      "date": "9 Dec 2026",
+      "url": "https://live.deutsche-boerse.com/news/Geekplus-Gino-1-Humanoid-Robot-Ships-in-Batches-Less-Than-Five-Months-After-Debut-f857748f-0b55-4bef-9c37-b9c6dbea7eca",
+      "image": "https://nwr.eqs-cockpit.com/fncls2.ssx?fn=download2_file&code_str=f76dc05b4e0ca709c4a2306fba00da3f",
+      "credit": "Image © Geekplus"
+    },
+    {
+      "iso": "2026-12-09",
       "chip": "Product",
       "title": "Noble Machines opens preorders for its next-gen Moby",
       "summary": "California's Noble Machines has launched the next generation of Moby, a bipedal general-purpose robot for manufacturing, logistics and construction that customers can retask by demonstration rather than programming, according to the company. Early-access preorders are open, first customer shipments are planned for Q2 2027, and an undisclosed new round brought in Panasonic, RICOH and Shimizu as strategic investors.",
