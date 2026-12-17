@@ -4,6 +4,17 @@
   "items": [
     {
       "iso": "2026-12-16",
+      "chip": "Deployment",
+      "title": "Singapore lines up 50+ robots for a Punggol street trial",
+      "summary": "Singapore plans to put more than 50 robots, humanoids among them, into its Punggol Digital District from early 2027 to test whether machines from different makers can share public space for cleaning, patrols and visitor guidance. An AgiBot X2 biped will lead campus tours at the Singapore Institute of Technology, with staff accompanying the robots during the initial trial.",
+      "source": "CNBC",
+      "date": "16 Dec 2026",
+      "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+      "art": "green",
+      "artTitle": "Punggol Robot Trial"
+    },
+    {
+      "iso": "2026-12-16",
       "chip": "Pipeline",
       "title": "Agility grows its Digit pipeline to 40 prospects",
       "summary": "Agility Robotics says its Customer Access Program pipeline has grown from 30 to 40 customers and prospects since its October investor day, and that it has signed eight new facility deployments in 2026 – five of them since early October. The Nasdaq-listed company, now at roughly 540 employees, also plans a new 50,000 sq ft facility in Pittsburgh as it readies Digit 5 for early customer access in the first half of 2027.",
@@ -12,6 +23,17 @@
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3423124/0/en/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai.html",
       "image": "https://cdn.prod.website-files.com/68d6ca150ffa11fdc25d7575/699fdc16d3c0aca895e5b80e_Agility_Digit_01.avif",
       "credit": "Image © Agility Robotics"
+    },
+    {
+      "iso": "2026-12-15",
+      "chip": "Home Robots",
+      "title": "Tuesday Labs prices its Voxel home humanoid at $20,000",
+      "summary": "New York startup Tuesday Labs is pitching Voxel, a small orange humanoid meant to tidy homes, at $20,000 with deliveries slated for 2028 and beta tests in employee homes from mid-2027. The robot can't yet do the pick-and-place work it is meant for; for now the company is betting on expressive, Pixar-assisted motion and on third-party robot models to close the gap.",
+      "source": "TechCrunch",
+      "date": "15 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "art": "yellow",
+      "artTitle": "$20,000 Voxel"
     },
     {
       "iso": "2026-12-15",
