@@ -15,6 +15,17 @@
     },
     {
       "iso": "2026-12-18",
+      "chip": "Funding",
+      "title": "LionsBot raises $84.4M and points some of it at humanoids",
+      "summary": "Singapore cleaning-robot maker LionsBot has closed an $84.4 million Series B2 with Germany's Freudenberg Group as a new backer. Alongside a wider cleaning-robot range, the money supports research and engineering, and its subsidiary Griffin Labs is developing humanoid robots on LionsBot's own Griffin Alpha model, according to the company, which counts more than 8,000 robots deployed in 40+ countries.",
+      "source": "LionsBot",
+      "date": "18 Dec 2026",
+      "url": "https://www.lionsbot.com/news/series-b2-freudenberg-2026",
+      "art": "yellow",
+      "artTitle": "$84.4M for Series B2"
+    },
+    {
+      "iso": "2026-12-18",
       "chip": "Regulation",
       "title": "Nine Chinese ministries sign off on a humanoid standards plan",
       "summary": "MIIT and eight other departments have issued a national guide for humanoid robot industry standards, aiming for at least 100 key standards by 2028 across six areas, from brain-inspired computing and limbs and components to complete robots, applications and safety and ethics. More than 200 companies and institutions are meant to put the system into practice.",
