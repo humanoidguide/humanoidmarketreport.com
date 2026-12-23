@@ -5,6 +5,17 @@
     {
       "iso": "2026-12-22",
       "chip": "Deployment",
+      "title": "X-Humanoid's wheeled robots help build its bipeds",
+      "summary": "On a pilot line in Beijing, wheeled Tianyi robots fit connectors, insert chips and drive screws for the two-legged Tiangong 3.0, though footage doesn't show how independently they work. X-Humanoid has shipped just over a dozen Tiangong robots to local universities and training programs, and plans to send about 1,000 robots to selected universities worldwide in 2027.",
+      "source": "humanoid.guide",
+      "date": "22 Dec 2026",
+      "url": "https://humanoid.guide/x-humanoid-pilots-tiangong-3-0-assembly-with-wheeled-robots/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
+      "art": "green",
+      "artTitle": "Robots building robots"
+    },
+    {
+      "iso": "2026-12-22",
+      "chip": "Deployment",
       "title": "SoftBank and Daiwa House teach humanoids to lay floors",
       "summary": "The two Japanese companies are testing domestically made humanoids on one interior job: gluing and installing the supports that sit under floor panels. The trial runs in simulation and on a physical test rig for now, with active construction sites planned as the next step.",
       "source": "humanoid.guide",
