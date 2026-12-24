@@ -26,6 +26,17 @@
     },
     {
       "iso": "2026-12-22",
+      "chip": "Partnership",
+      "title": "Foxconn and Kawasaki plan a semi-humanoid venture in Taiwan",
+      "summary": "Foxconn's venture fund and its subsidiary Pan-International will hold 51% of the planned AI robotics company, which starts with semi-humanoid robots for factories and hospitals. It intends to sell and lease the machines, then turn data from live robot operations into a business of its own; so far it's a memorandum of understanding, and the release gives no investment figure or launch date.",
+      "source": "Kawasaki Heavy Industries",
+      "date": "22 Dec 2026",
+      "url": "https://global.kawasaki.com/news_261222-2e.pdf",
+      "art": "yellow",
+      "artTitle": "Foxconn × Kawasaki"
+    },
+    {
+      "iso": "2026-12-22",
       "chip": "Deployment",
       "title": "X-Humanoid's wheeled robots help build its bipeds",
       "summary": "On a pilot line in Beijing, wheeled Tianyi robots fit connectors, insert chips and drive screws for the two-legged Tiangong 3.0, though footage doesn't show how independently they work. X-Humanoid has shipped just over a dozen Tiangong robots to local universities and training programs, and plans to send about 1,000 robots to selected universities worldwide in 2027.",
