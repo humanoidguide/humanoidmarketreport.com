@@ -3,6 +3,17 @@
   "topic": "humanoid robot market: funding, manufacturers, deployments, IPOs, adoption",
   "items": [
     {
+      "iso": "2026-12-25",
+      "chip": "Deployment",
+      "title": "Unitree puts G1-D humanoids on trial at a car parts line",
+      "summary": "The dual-arm robots are in preliminary trials at an unnamed Chinese maker of car seats, headrests and armrests, and largely meet the workstations' demands for precision, speed and service life, according to Unitree. There are no output figures, and the company says industrial humanoids still need better efficiency and long-term reliability.",
+      "source": "humanoid.guide",
+      "date": "25 Dec 2026",
+      "url": "https://humanoid.guide/unitree-g1-d-humanoids-enter-trials-on-a-car-parts-line/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
+      "art": "green",
+      "artTitle": "G1-D on trial"
+    },
+    {
       "iso": "2026-12-24",
       "chip": "Regulation",
       "title": "Rainbow's RB-Y1 gets a conditional pass back into the US",
