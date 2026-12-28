@@ -5,12 +5,34 @@
     {
       "iso": "2026-12-27",
       "chip": "Product",
+      "title": "Shanghai's open-source Azure Dragon lists at $74,500",
+      "summary": "The 185 cm, 80 kg humanoid from Shanghai's National-Local Joint Humanoid Robot Innovation Center walks with a 40 kg payload and runs for about three hours per charge. First shown in 2024, it's still listed as a prototype for labs and universities, and humanoid.guide rates its skills at just 2 out of 10.",
+      "source": "humanoid.guide",
+      "date": "27 Dec 2026",
+      "url": "https://humanoid.guide/welcome-azure-dragon/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2026/12/screenshot-46.jpg",
+      "credit": "Image © Humanoid Guide"
+    },
+    {
+      "iso": "2026-12-27",
+      "chip": "Product",
       "title": "India's iHub lists Tara Gen2 at $35,000",
       "summary": "The 190 cm industrial humanoid carries up to 20 kg and runs for as long as six hours per charge, with a lift that adds 400 mm of vertical reach. Humanoid.guide lists it as a prototype at $35,000, but notes that iHub Robotics hasn't published a price itself – so treat the figure as indicative.",
       "source": "humanoid.guide",
       "date": "27 Dec 2026",
       "url": "https://humanoid.guide/product/tara-gen2/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
       "image": "https://humanoid.guide/wp-content/uploads/2026/12/screenshot-44.jpg",
+      "credit": "Image © Humanoid Guide"
+    },
+    {
+      "iso": "2026-12-26",
+      "chip": "Product",
+      "title": "PL Universe's 400 kg ProWhite 2.0 lists at $45,000",
+      "summary": "The wheeled two-armed humanoid stands just over two metres tall, runs for a rated eight hours per charge and is aimed at electronics, car and semiconductor plants. Humanoid.guide lists it as in production, with sorting and assembly as its rated tasks.",
+      "source": "humanoid.guide",
+      "date": "26 Dec 2026",
+      "url": "https://humanoid.guide/welcome-prowhite-2-0/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2026/12/screenshot-41.jpg",
       "credit": "Image © Humanoid Guide"
     },
     {
