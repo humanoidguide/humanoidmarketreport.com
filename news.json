@@ -3,6 +3,39 @@
   "topic": "humanoid robot market: funding, manufacturers, deployments, IPOs, adoption",
   "items": [
     {
+      "iso": "2026-12-28",
+      "chip": "Production",
+      "title": "UBTECH builds its 5,000th robot, and not all of them walk",
+      "summary": "A Walker S3 became number 5,000 at the Liuzhou plant on 26 December, exactly a year after number 1,000, according to UBTECH. The tally is cumulative and includes the wheeled Cruzr S2 and Cruzr Y1, so it isn't 5,000 bipeds – and the plant's 10,000-a-year capacity is a design target, not actual output.",
+      "source": "humanoid.guide",
+      "date": "28 Dec 2026",
+      "url": "https://humanoid.guide/ubtech-robot-production-reaches-5000-with-a-walker-s3/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2026/12/ubtech-robot-production-reaches-5-000-with-a-walker-s3.jpg",
+      "credit": "Image © Humanoid Guide"
+    },
+    {
+      "iso": "2026-12-28",
+      "chip": "Product",
+      "title": "Nori's A3 home robot is in production at $1,688",
+      "summary": "The San Francisco company's 20 kg robot rolls on wheels, with two arms on a column that rises from 69 to 145 cm for loading dishwashers and folding clothes. Its AI models run off the robot rather than on its Raspberry Pi 5, and humanoid.guide rates its skills at 3 out of 10.",
+      "source": "humanoid.guide",
+      "date": "28 Dec 2026",
+      "url": "https://humanoid.guide/welcome-nori-a3/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2026/12/screenshot-49.jpg",
+      "credit": "Image © Humanoid Guide"
+    },
+    {
+      "iso": "2026-12-28",
+      "chip": "Product",
+      "title": "iHub's KARNA biped lists at $15,000",
+      "summary": "The 163 cm factory humanoid from Kochi, India lifts up to 25 kg per arm and runs for three hours per charge on iHub Robotics' own 3.3-billion-parameter model. It's still a prototype, and humanoid.guide notes that iHub hasn't published a price itself – so treat the figure as indicative.",
+      "source": "humanoid.guide",
+      "date": "28 Dec 2026",
+      "url": "https://humanoid.guide/product/karna-humanoid-robot/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2026/12/screenshot-48.jpg",
+      "credit": "Image © Humanoid Guide"
+    },
+    {
       "iso": "2026-12-27",
       "chip": "Product",
       "title": "Shanghai's open-source Azure Dragon lists at $74,500",
