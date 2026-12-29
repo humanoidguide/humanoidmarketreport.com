@@ -4,6 +4,17 @@
   "items": [
     {
       "iso": "2026-12-29",
+      "chip": "Regulation",
+      "title": "South Korea writes a rulebook for humanoids at work",
+      "summary": "Humanoids can work beside people without fences, provided the employer has assessed the risks and added safeguards, under a voluntary guide from the labor and industry ministries. Legged robots should also be able to settle into a stable pose, such as sitting or lying down, when stopped – because an abrupt stop can topple them.",
+      "source": "humanoid.guide",
+      "date": "29 Dec 2026",
+      "url": "https://humanoid.guide/south-korea-issues-humanoid-safety-guide-for-shared-workplaces/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2026/12/south-korea-issues-humanoid-safety-guide-for-shared.jpg",
+      "credit": "Image © Humanoid Guide"
+    },
+    {
+      "iso": "2026-12-29",
       "chip": "Funding",
       "title": "Ant Group's Robbyant raises 6 billion yuan for robot brains",
       "summary": "More than 20 strategic and financial investors joined the Series A, worth about $840 million by Reuters' conversion. Most of it goes to foundation models and getting them into commercial use faster – and the two-year-old company isn't disclosing its valuation.",
@@ -12,6 +23,17 @@
       "url": "https://whtc.com/2026/12/28/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round/",
       "art": "yellow",
       "artTitle": "6 billion yuan"
+    },
+    {
+      "iso": "2026-12-28",
+      "chip": "Product",
+      "title": "Mobileye's MenteeBot V3.1 lists at $55,000",
+      "summary": "The 175 cm biped carries up to 25 kg and runs four hours on a charge, but it's still a prototype. Humanoid.guide's listing has experimental production batches planned for 2027 and commercial deployment from 2028.",
+      "source": "humanoid.guide",
+      "date": "28 Dec 2026",
+      "url": "https://humanoid.guide/product/menteebot-v3-1/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2026/12/screenshot-51.jpg",
+      "credit": "Image © Humanoid Guide"
     },
     {
       "iso": "2026-12-28",
