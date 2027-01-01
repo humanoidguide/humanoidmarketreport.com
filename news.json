@@ -3,6 +3,17 @@
   "topic": "humanoid robot market: funding, manufacturers, deployments, IPOs, adoption",
   "items": [
     {
+      "iso": "2027-01-01",
+      "chip": "Product",
+      "title": "ViHero puts Xiaowei on wheels for $90,000",
+      "summary": "The AGV Xiaowei pairs a humanlike upper body with a four-wheel-drive base, adjusts from 112 to 172 cm and has two five-fingered hands. It's in production in China. Humanoid.guide's Skill Score: 4 out of 10.",
+      "source": "humanoid.guide",
+      "date": "1 Jan 2027",
+      "url": "https://humanoid.guide/welcome-agv-xiaowei/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2027/01/screenshot.jpg",
+      "credit": "Image © Humanoid Guide"
+    },
+    {
       "iso": "2026-12-31",
       "chip": "Launch",
       "title": "Tesla shows Optimus Gen 3 with nobody at the controls",
@@ -34,6 +45,17 @@
       "url": "https://humanoid.guide/welcome-l1-2/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
       "image": "https://humanoid.guide/wp-content/uploads/2026/12/screenshot-60.jpg",
       "credit": "Image © Humanoid Guide"
+    },
+    {
+      "iso": "2026-12-30",
+      "chip": "Funding",
+      "title": "Pudu raises about $150M and passes a $2B valuation",
+      "summary": "The Shenzhen company, whose range runs from service robots to semi-humanoids and humanoids, will spend the money on new products, manufacturing and global operations. It has shipped more than 150,000 robots, according to Pudu. The release doesn't name the investors.",
+      "source": "Pudu Robotics (PR Newswire)",
+      "date": "30 Dec 2026",
+      "url": "https://www.prnewswire.com/apac/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976373.html",
+      "image": "https://mmx.prnewswire.com/media/MS2059380/20261230074217EST_image_1.jpg?id=OA3146367&p=medium",
+      "credit": "Image © Pudu Robotics"
     },
     {
       "iso": "2026-12-30",
