@@ -4,6 +4,17 @@
   "items": [
     {
       "iso": "2027-01-02",
+      "chip": "Demo",
+      "title": "Foundation's Phantom MKII goes for an hour-long walk in San Francisco",
+      "summary": "The humanoid covered the Embarcadero from Pier 28 to Ferry Plaza in just over an hour, shaking hands on the way, and used 17 percentage points of battery. The walk wasn't a load test, and the 200-pound carrying capacity is according to Foundation.",
+      "source": "humanoid.guide",
+      "date": "2 Jan 2027",
+      "url": "https://humanoid.guide/phantom-mkii-humanoid-walks-san-franciscos-embarcadero/?utm_source=microsite&utm_medium=referral&utm_campaign=mr2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2027/01/phantom-mkii-humanoid-walks-san-francisco-s-embarcadero-scaled.jpg",
+      "credit": "Image © Foundation"
+    },
+    {
+      "iso": "2027-01-02",
       "chip": "Product",
       "title": "Faraday Future's Faber S is a $150,000 prototype",
       "summary": "The 170 cm wheeled humanoid carries 3.5 to 5 kg per arm, grips with two-finger claws and is meant for research and logistics. It's still early days: humanoid.guide's Skill Score is 2 out of 10.",
